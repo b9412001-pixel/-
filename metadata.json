@@ -1,0 +1,7 @@
+{
+  "name": "小萌老師的自然實驗室",
+  "description": "專為國小五年級學生設計的互動式自然科學教學平台，包含AI問答、學習統計、獎勵機制及護眼提醒功能。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
